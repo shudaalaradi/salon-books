@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://hlrhpmsfcvamljjbiljo.supabase.co; img-src 'self' data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#0F1820">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="دفاتر الصالون">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<title>دفاتر الصالون</title>
+<link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css"></head><body>
+<section id="login" hidden><img src="logo.png" alt="Salon Huda Alaradi"><h1>دفاتر الصالون</h1>
+<form id="lf"><label>الإيميل<input name="email" type="email" autocomplete="username" dir="ltr" required></label>
+<label>كلمة السر<input name="password" type="password" autocomplete="current-password" dir="ltr" required></label>
+<p class="err" role="alert"></p><button class="btn w">دخول</button></form></section>
+<div id="app" hidden><header><div class="in"><h1>دفاتر الصالون</h1><div class="step"><button id="prev" aria-label="الشهر السابق"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button><b id="per" aria-live="polite"></b><button id="next" aria-label="الشهر التالي"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button></div></div></header>
+<main id="m"></main><nav aria-label="الأقسام"><div id="tabs"></div></nav></div>
+<dialog id="dlg"></dialog><div id="toast" role="status" hidden></div>
+<script src="app.js"></script></body></html>
